@@ -10,7 +10,7 @@ This marketplace provides MCP (Model Context Protocol) servers and skills for li
 
 ```bash
 # Add the marketplace
-/plugin marketplace add anthropics/life-sciences
+/plugin marketplace add kernelius-hq/life-sciences
 
 # Install MCP servers
 /plugin install pubmed@life-sciences
@@ -118,7 +118,7 @@ Deep learning toolkit for single-cell omics analysis using scvi-tools. Includes 
 ### 1. Add the marketplace (one time)
 
 ```bash
-/plugin marketplace add https://github.com/anthropics/life-sciences.git
+/plugin marketplace add https://github.com/kernelius-hq/life-sciences.git
 ```
 
 ### 2. Install specific plugins
